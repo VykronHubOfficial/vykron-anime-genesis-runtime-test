@@ -1,4 +1,8 @@
-# Anime Genesis · Vykron Hub · TEST001
+# Anime Genesis · Vykron Hub · TEST002
+
+TEST002 fixes early Auto Execute startup, waits for native data, deduplicates continuation and honors disabled preferences. Farm takes movement priority over proximity-only Stars, shows explicit selection/respawn states and opens NPC selection when enabled without a target. Healthy unrendered enemies can be approached before attacking.
+
+Ace's live test teleported between Pirate Rookie and Marine Guard, then automatically loaded GENESIS002 after rejoining and resumed Marine Guard farming about 5.1 studs from the NPC. The previous local profile was backed up, and Marine Guard was left selected for testing. Active and the official loader/catalog were not changed.
 
 This repository contains the **local development test launcher** and the separately **license-guarded protected runtime**. The implementation sources remain in the private `VykronHubOfficial/vykron-anime-genesis-test` repository.
 
@@ -26,8 +30,8 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/VykronHubOfficial/vyk
 
 ## Validation and remaining work
 
-55 automated checks pass, and source/guarded/protected/launcher files compile. The 12-tab hub loaded live in Ace's Genesis session. Stable target damage, native attack timing and a quest counter increase were observed after the native-context correction.
+73 automated checks pass, and source/guarded/protected/launcher files compile. The 12-tab hub loaded live in Ace's Genesis session. Stable target damage, native attack timing and a quest counter increase were observed after the native-context correction. TEST002 adds live NPC switching and a real rejoin/automatic farm resumption check.
 
-The final visual/opacity check was interrupted; the connected game subsequently changed, so opacity's final validation is automated rather than observed live. A complete scheduled Dungeon return, every paid roll/upgrade, actual inventory sales, prolonged session/reconnect/teleport and mobile still need live checks. No sale or Robux purchase was used for validation.
+The final visual/opacity check was interrupted; the connected game subsequently changed, so opacity's final validation is automated rather than observed live. A complete scheduled Dungeon return, every paid roll/upgrade, actual inventory sales, prolonged sessions, disconnect-triggered reconnect and mobile still need live checks. No Robux purchase or inventory sale was deliberately invoked for validation; saved automation preferences were restored after the isolated farm probe.
 
 The current game's Medium/Hard Dungeon difficulties are Coming Soon. Sky Trial/Raid protocols, Pet Accessories, Sky-specific player/weapon passives and Auto Rank Up are not claimed for Genesis. Serum/Fingers native panels are linked, but full automation of those additional progression systems remains pending. No Genesis redeem codes have been verified. The private README contains the complete implementation map, update instructions and rollback procedure.
